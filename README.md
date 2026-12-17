@@ -1,2 +1,4 @@
 # deck-coverter
-mengubah deck .ydk ke .json dan sebaliknya
+Mengubah deck .ydk ke .json dan sebaliknya.
+
+Di YgoMaster menggunakan deck dengan format *.json. Sedangkan di EdoPro, MDpro, atau lainnya menggunakan deck dengan format *.ydk. Konversi menggunakan list dari dile Data/YdkIds.txt di installasi YgoMaster.
